@@ -1,0 +1,1 @@
+<div align="center">This documentation is &copy; 2017 <a href="www.cityofchicago.org">City of Chicago</a> and licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.</div>
